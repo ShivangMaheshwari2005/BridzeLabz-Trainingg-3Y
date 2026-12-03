@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Read JavaScript notes",
+      "priority": "low",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Complete AJAX assignment",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": 3,
+      "title": "Practice SQL queries",
+      "priority": "medium",
+      "completed": true
+    },
+    {
+      "id": 4,
+      "title": "Revise jQuery",
+      "priority": "low",
+      "completed": true
+    },
+    {
+      "id": 5,
+      "title": "Prepare project demo",
+      "priority": "high",
+      "completed": false
+    }
+  ]
+}
