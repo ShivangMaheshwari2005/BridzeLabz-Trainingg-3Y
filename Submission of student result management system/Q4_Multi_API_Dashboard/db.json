@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aarav"
+    },
+    {
+      "id": 2,
+      "name": "Diya"
+    },
+    {
+      "id": 3,
+      "name": "Kabir"
+    },
+    {
+      "id": 4,
+      "name": "Anaya"
+    },
+    {
+      "id": 5,
+      "name": "Ishaan"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "item": "Mouse"
+    },
+    {
+      "id": 2,
+      "item": "Keyboard"
+    },
+    {
+      "id": 3,
+      "item": "Monitor"
+    },
+    {
+      "id": 4,
+      "item": "Laptop"
+    },
+    {
+      "id": 5,
+      "item": "Headphones"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Mouse"
+    },
+    {
+      "id": 2,
+      "name": "Keyboard"
+    },
+    {
+      "id": 3,
+      "name": "Monitor"
+    },
+    {
+      "id": 4,
+      "name": "Laptop"
+    },
+    {
+      "id": 5,
+      "name": "Headphones"
+    }
+  ]
+}
